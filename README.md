@@ -37,7 +37,7 @@ testdata/
   fastqs/GRCh37/         sarek tiny tumor/normal FASTQs (2 lanes per sample)
   fastqs/GRCh37_umi/     sarek tiny tumor/normal FASTQs with UMIs (2 lanes per sample)
   bam/                   deduplicated TUMOR, NORMAL and 1234T BAMs
-  vcf/                   HaplotypeCaller, Mutect2/SAGE PASS-only and VEP-annotated somatic VCFs
+  vcf/                   HaplotypeCaller, Mutect2/SAGE PASS-only, VEP-annotated somatic and Mutect2 tumor-only VCFs
   gridss/                GRIDSS SV VCF (GRIPSS tests)
   jumble/                Jumble CNV segments + calls (tumor, normal)
   purecn/                CNVkit cnr/seg + Mutect2 calls (PureCN tests)
@@ -75,5 +75,6 @@ HMF/SAGE/GRIDSS resources have no public downsampled equivalents; minimal-but-va
 | `annotations/cancer_gene_annotations_for_curation.37.v2.csv` | Header + one placeholder row |
 | `targets/test_panel.bed.reference.RDS` | Mock jumble reference with dummy counts |
 | `testdata/gridss/TUMOR_NORMAL.gridss.vcf.gz` | GRIDSS header + five synthetic breakend pairs |
+| `testdata/vcf/TUMOR_ONLY_mutect2_filtered.vep.vcf.gz` | Mutect2 tumor-only header + nine synthetic records with FILTER and VEP `gnomADg_AF` values |
 
 These allow SAGE / GRIDSS / GRIPSS / annotation steps to run but do not produce biologically meaningful calls.
